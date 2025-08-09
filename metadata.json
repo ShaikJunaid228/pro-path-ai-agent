@@ -1,0 +1,6 @@
+{
+  "name": "ProPath AI Career Coach Agent",
+  "description": "An AI-powered application to help with career development, including a chatbot, resume analyzer, roadmap generator, cover letter writer, mock interview simulator, and salary estimator.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
